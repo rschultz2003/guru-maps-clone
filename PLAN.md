@@ -1,6 +1,6 @@
 # Master plan — Atlas Maps (Guru Maps clone)
 
-Date: 2026-11-27. Status: Phase 1 scaffold functional on `main`. Cloud Agent requires user-provided `CURSOR_API_KEY`. Open PR #2 available for Phase 1 polish.
+Date: 2026-12-03. Status: Phase 1 scaffold functional on `main`. Cloud Agent requires user-provided `CURSOR_API_KEY`. Open PR #2 available for Phase 1 polish.
 
 ## Architecture
 
