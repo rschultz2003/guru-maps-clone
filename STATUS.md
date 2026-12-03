@@ -1,9 +1,9 @@
-# Status — 3 Dec 2026 (Chief of Staff)
+# Status — 4 Dec 2026 (Chief of Staff)
 
 - **Master plan and full spec** live on main: `README.md` (product parity target matching Guru Maps public features + custom icon differentiator, tech stack, layout, run instructions) and `PLAN.md` (architecture, data model, phased delivery with acceptance criteria).
 - **Repo**: https://github.com/rschultz2003/guru-maps-clone
 - **Product name**: Atlas Maps (not affiliated with Guru Maps / Evgen Bodunov). Do not copy trademarks, icons, or store copy.
-- **Phase 1 scaffold** on `main` in `apps/mobile`: Expo + TypeScript + MapLibre + SQLite + image picker + folders (create/show-hide) + pin list + long-press pin creation + custom icon upload path (resize to 128px PNG, hash-based dedupe) + SymbolLayer rendering. Current style is demo tiles (`https://demotiles.maplibre.org/style.json`); agent should switch to OpenFreeMap Liberty + attribution.
+- **Phase 1 scaffold** on `main` in `apps/mobile`: Expo + TypeScript + MapLibre + SQLite + image picker + folders (create/show-hide) + pin list + long-press pin creation + custom icon upload path (resize, hash-based dedupe) + SymbolLayer rendering via `Images` + `iconImage: ["get", "iconId"]`. Current style is demo tiles (`https://demotiles.maplibre.org/style.json`); agent should switch to OpenFreeMap Liberty + attribution.
 - **Open PR**: https://github.com/rschultz2003/guru-maps-clone/pull/2 (branch `cursor/phase1-mvp-polish-d007`) — Phase 1 MVP polish from prior Cloud Agent. Review and merge recommended. Agent ID: bc-6e852429-517d-501a-b705-da3d429cd007
 - **Architecture**: On-device first (SQLite + local icon files under documents/icons/), MapLibre OSM vector, privacy-first, no ads/analytics in free tier. Pro tier and sync planned for Phase 4.
 - **Cursor Cloud Agents**: No `CURSOR_API_KEY` available in the current environment. Key required from https://cursor.com/dashboard/api (Basic auth `KEY:`).
@@ -24,7 +24,7 @@ No ads on either tier. Location stays on device. Privacy-first.
 
 ## Launch / continue live build
 
-To finish Phase 1 polish, review/merge PR #2, or expand to later phases:
+To finish Phase 1 polish (Liberty style + attribution, free-tier warning, GPX/KML share, icon harden), review/merge PR #2, or expand to later phases:
 
 ```bash
 export CURSOR_API_KEY=your_key_here
