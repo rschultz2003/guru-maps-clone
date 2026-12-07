@@ -1,6 +1,6 @@
 # Master plan — Atlas Maps (Guru Maps clone)
 
-Date: 2026-12-03. Status: Phase 1 scaffold functional on `main`. Cloud Agent requires user-provided `CURSOR_API_KEY`. Open PR #2 available for Phase 1 polish.
+Date: 2026-12-08. Status: Phase 1 scaffold functional on `main`. Cloud Agent requires user-provided `CURSOR_API_KEY`. Open PR #2 available for Phase 1 polish.
 
 ## Architecture
 
@@ -22,7 +22,7 @@ Date: 2026-12-03. Status: Phase 1 scaffold functional on `main`. Cloud Agent req
 
 ### Data model (SQLite)
 
-- `folders(id TEXT PK, name, color, visible INTEGER, sort, updated_at, deleted_at)`
+- `folders(id TEXT PK, name, color, visible INTEGER, sort, parent_id, updated_at, deleted_at)`
 - `markers(id TEXT PK, folder_id, name, notes, lat REAL, lon REAL, icon_id, created_at, updated_at, deleted_at)`
 - `icons(id TEXT PK, kind TEXT, builtin_key, file_uri, width, height, updated_at)`
 - `tracks(id, name, started_at, ended_at, stats_json, updated_at, deleted_at)` / `track_points(id, track_id, lat, lon, ele, time, speed)` (Phase 3)

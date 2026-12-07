@@ -1,6 +1,6 @@
 # Atlas Maps
 
-Privacy-first offline maps client inspired by the public feature set of Guru Maps (App Store id 321745474), **not affiliated** with Evgen Bodunov or Guru Maps. Do not copy their name, icons, screenshots, trademarks, or store copy into the product UI or metadata.
+Privacy-first offline maps client inspired by the **public feature set** of Guru Maps (App Store id 321745474). **Not affiliated** with Evgen Bodunov or Guru Maps. Do not copy their name, icons, screenshots, trademarks, or store copy into the product UI or metadata.
 
 **Core differentiator**: Drop a pin and easily upload your own custom icon or photo onto that coordinate. Organize in folders/collections. Fully offline-capable where possible. Rendered as first-class MapLibre symbols.
 
@@ -21,7 +21,7 @@ Match the public Guru Maps surface (as of late 2026), then exceed it on custom i
 - **CarPlay**: Offline maps + voice directions.
 - **Apple Watch**: Companion for active track recording and navigation prompts.
 - **No ads. Privacy-first**: Location stays on device. No third-party analytics in free tier.
-- Free tier limits (e.g., 15 markers); Pro unlocks unlimited + offline regions + tracks + sync + specialized layers + 3D.
+- Free tier limits (e.g., 15 markers, 3 offline regions, 15 tracks); Pro unlocks unlimited + offline regions + tracks + sync + specialized layers + 3D.
 
 ## Tech stack
 
@@ -32,7 +32,7 @@ Match the public Guru Maps surface (as of late 2026), then exceed it on custom i
 - **Location**: `expo-location` (background for tracks).
 - **Backend (Phase 4)**: Lightweight API (Cloudflare Workers or Node) + object storage for icons + Postgres/SQLite for sync. Magic-link auth. Last-write-wins + tombstones.
 - **Routing**: Valhalla or OSRM (online first, offline graph later).
-- **Export**: GPX/KML writers already scaffolded.
+- **Export**: GPX/KML writers already scaffolded in `src/export/`.
 
 ## Layout
 
