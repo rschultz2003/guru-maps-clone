@@ -1,6 +1,6 @@
 # Master plan — Atlas Maps (Guru Maps clone)
 
-Date: 2026-12-08. Status: Phase 1 scaffold functional on `main`. Cloud Agent requires user-provided `CURSOR_API_KEY`. Open PR #2 available for Phase 1 polish.
+Date: 2026-12-09. Status: Phase 1 scaffold functional on `main`. Cloud Agent requires user-provided `CURSOR_API_KEY`. Open PR #2 available for Phase 1 polish.
 
 ## Architecture
 
@@ -16,7 +16,7 @@ Date: 2026-12-08. Status: Phase 1 scaffold functional on `main`. Cloud Agent req
 ```
 
 - **On-device first**: Source of truth until sync enabled. Every entity has UUID + `updated_at`. Soft deletes via tombstones.
-- **Custom icons differentiator**: Upload image → resize to WebP → store URI in SQLite → `MapLibre.Images` / SymbolLayer with `icon-image`. Fallback if missing. Easy upload UX is the product edge.
+- **Custom icons differentiator**: Upload image → resize to ~128px WebP/PNG → store URI in SQLite → MapLibre `Images` / SymbolLayer with `icon-image`. Fallback if missing. Easy upload UX is the product edge.
 - **Offline**: MapLibre OfflineManager for regions, or PMTiles/MBTiles extracts. No scraping of tile servers. Visible OSM attribution always.
 - **Privacy**: No ads, no analytics SDKs in MVP. Location stays on device. Sync opt-in.
 
